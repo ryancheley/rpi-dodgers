@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 from dateutil.relativedelta import relativedelta
-from sense_hat import SenseHat  # ty: ignore[unresolved-import]  # Pi-only dep
+from sense_hat import SenseHat  # ty: ignore[import-not-found]  # Pi-only dep
 
 
 def main(team_id):
