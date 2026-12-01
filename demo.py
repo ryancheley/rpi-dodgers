@@ -1,6 +1,6 @@
 import subprocess
 
-from sense_hat import SenseHat  # ty: ignore[unresolved-import]  # Pi-only dep
+from sense_hat import SenseHat  # ty: ignore[import-not-found]  # Pi-only dep
 
 
 def main():
