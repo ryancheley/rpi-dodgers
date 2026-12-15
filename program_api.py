@@ -144,7 +144,7 @@ def run_checker(game_id, team_id):
         batting = "away" if play["about"]["halfInning"] == "top" else "home"
         if teams[batting]["id"] != team_id:
             continue
-        scored_at = datetime.fromisoformat(play["about"]["endTime"])
+        scored_at = datetime.fromisoformat(play["about"]["endTime"]).astimezone()
         if 0 <= (now - scored_at).total_seconds() < 3 * 60:
             result = play["result"]
             score = f"{result['awayScore']}-{result['homeScore']}"
